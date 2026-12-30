@@ -1,0 +1,20 @@
+# Python
+__pycache__/
+*.pyc
+*.pyo
+
+# Кэш картинок: перегенерируется автоматически при первом запуске
+# (см. app/assets.py — Assets.image: bundled → cache → рендер)
+napominalka/app/assets/*.png
+
+# Иконка: генерируется scripts/make_icon.py
+icon.ico
+
+# Данные пользователя (не попадают в репозиторий)
+*.json
+data/
+Napominalka/
+
+# Временные файлы тестов и скриншотов
+/tmp/
+*.log
