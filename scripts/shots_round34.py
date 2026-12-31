@@ -237,7 +237,7 @@ def meeting(uid, title, start, room=""):
 
 
 app.update_calendar_events(
-    eeting("plan-uid", "Планинг недели", now + 40 * 60,
+    [meeting("plan-uid", "Планинг недели", now + 40 * 60,
              room="https://dion.vc/event/planning-room"),
      meeting("demo-uid", "Демо для заказчика", now + 2 * 3600,
              room="https://dion.vc/event/demo-room-42")], "vk")
@@ -275,7 +275,7 @@ app.notifier.toast = None
 overdue.status = "done"
 app.save()
 app.update_calendar_events(
-    eeting("plan-uid", "Планинг недели", now + 40 * 60,
+    [meeting("plan-uid", "Планинг недели", now + 40 * 60,
              room="https://dion.vc/event/planning-room"),
      meeting("new-uid", "Встреча один на один", now + 30 * 60,
              room="")], "vk")

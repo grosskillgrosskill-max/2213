@@ -10,9 +10,9 @@ try:
 except ImportError:
     winsound = None
 
-MEDIA_DIR = os.path.join(os.environ.get("WINDIR", r"C:\\Windows"), "Media")
+MEDIA_DIR = os.path.join(os.environ.get("WINDIR", r"C:\Windows"), "Media")
 
-# (имя файла в C:\\Windows\\Media, подпись в интерфейсе, запасной псевдоним)
+# (имя файла в C:\Windows\Media, подпись в интерфейсе, запасной псевдоним)
 CURATED = (
     ("", "Без звука", None),
     ("Windows Notify System Generic.wav", "Уведомление системы", "SystemAsterisk"),

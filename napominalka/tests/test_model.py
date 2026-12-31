@@ -41,7 +41,7 @@ class TestModel(unittest.TestCase):
         medium = store.add("средний", "medium")
         active = store.active()
         self.assertEqual([t.id for t in active],
-                         igh.id, medium.id, low.id])
+                         [high.id, medium.id, low.id])
 
     def test_completed_split_and_order(self):
         store = self._store()
@@ -176,7 +176,6 @@ class TestTagsAndRestore(unittest.TestCase):
     def test_old_data_without_tags_loads(self):
         task = model.Task.from_dict({"id": "z9", "text": "старая"})
         self.assertEqual(task.tags, [])
-
 
 
 if __name__ == "__main__":
