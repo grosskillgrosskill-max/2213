@@ -178,5 +178,6 @@ class TestTagsAndRestore(unittest.TestCase):
         self.assertEqual(task.tags, [])
 
 
+
 if __name__ == "__main__":
     unittest.main()
