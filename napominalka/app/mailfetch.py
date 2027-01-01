@@ -197,7 +197,7 @@ def _quote(folder):
     """
     encoded = _utf7_encode(folder)
     escaped = encoded.replace("\\", "\\\\").replace('"', '\\"')
-    return '"{0}"'.format(encoded)
+    return '"{0}"'.format(escaped)
 
 
 def _uidvalidity(imap, folder):
