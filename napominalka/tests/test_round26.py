@@ -245,6 +245,7 @@ if tk is not None and HAVE_DISPLAY:
             return panel
 
         def test_no_priority_label_and_tips_say_priority(self):
+            import widgets
             panel = self._open_input()
             input_text = " ".join(
                 str(child.cget("text"))
