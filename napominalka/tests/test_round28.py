@@ -293,7 +293,7 @@ class TestCompactTooltip(unittest.TestCase):
                      "нет tkinter или графической среды")
 class TestExitConfirmation(unittest.TestCase):
     """Кнопка выхода спрашивает ДА / НЕТ — программа не закрывается
-случайным щелчком."""
+    случайным щелчком."""
 
     def setUp(self):
         import main as main_mod
@@ -406,8 +406,8 @@ def _event(uid, title, start, end=None, **extra):
                      "нужен экран и tkinter")
 class TestNewMeetingAck(unittest.TestCase):
     """«Понятно» на карточке «новая встреча»: подтвердить уведомление
-можно и не отвечая «Иду» / «Не иду» / «Может быть» — оба пути
-работают рядом."""
+    можно и не отвечая «Иду» / «Не иду» / «Может быть» — оба пути
+    работают рядом."""
 
     def setUp(self):
         import main as main_mod
@@ -456,7 +456,7 @@ class TestNewMeetingAck(unittest.TestCase):
 
     def test_card_has_both_ack_button_and_rsvp(self):
         """На карточке есть и «Понятно», и три ответа — выбор за
-пользователем."""
+        пользователем."""
         import widgets
         import texts
         toast, key, _ = self._news_toast()
