@@ -388,8 +388,10 @@ CALENDARS_XML = (
 MULTISTATUS_DISCOVERY = (
     '<?xml version="1.0" encoding="utf-8"?>\n'
     '<D:multistatus xmlns:D="DAV:">\n'
-    '<D:response><D:href>/calendars/ivanov%40vtb.ru/work/e1.ics</D:href></D:response>\n'
-    '<D:response><D:href>/calendars/ivanov%40vtb.ru/work/e2.ics</D:href></D:response>\n'
+    '<D:response><D:href>/calendars/ivanov%40vtb.ru/work/e1.ics</D:href>'
+    '</D:response>\n'
+    '<D:response><D:href>/calendars/ivanov%40vtb.ru/work/e2.ics</D:href>'
+    '</D:response>\n'
     '</D:multistatus>\n')
 MULTISTATUS_EMPTY = (
     '<?xml version="1.0" encoding="utf-8"?>\n'
