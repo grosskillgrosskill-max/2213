@@ -197,7 +197,7 @@ def _quote(folder):
     """
     encoded = _utf7_encode(folder)
     escaped = encoded.replace("\\", "\\\\").replace('"', '\\"')
-    return '"{0}"'.format(escaped)
+    return '"{0}"'.format(encoded)
 
 
 def _uidvalidity(imap, folder):
@@ -312,8 +312,8 @@ def _split_host_port(host, default_port=PORT_SSL):
 
 def _ssl_connect(host, port, timeout):
     """IMAP поверх SSL (порт 993): проверка сертификата, при неудаче —
-одна повторная попытка без проверки (о чём скажет статус).
-"""
+    одна повторная попытка без проверки (о чём скажет статус).
+    """
     try:
         return imaplib.IMAP4_SSL(host, port, timeout=timeout), False
     except ssl.SSLCertVerificationError:
@@ -328,9 +328,9 @@ def _ssl_connect(host, port, timeout):
 
 def _starttls_connect(host, port, timeout):
     """IMAP с поднятием шифра STARTTLS — порт 143, второй из документации
-VK Почты. Сертификат корпоративного сервера порой не проверяется —
-тогда одна повторная попытка без проверки.
-"""
+    VK Почты. Сертификат корпоративного сервера порой не проверяется —
+    тогда одна повторная попытка без проверки.
+    """
     try:
         imap = imaplib.IMAP4(host, port, timeout=timeout)
     except (OSError, imaplib.IMAP4.error) as error:

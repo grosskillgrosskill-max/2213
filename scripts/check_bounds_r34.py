@@ -217,11 +217,11 @@ picker2 = app.pickers[0]
 picker2._open_time_menu("hour")
 pump(app, 0.25)
 menu_hour = getattr(picker2, "_time_menu", None)
-audit(app, "меню-часов", extra_windows=enu_hour] if menu_hour else [])
+audit(app, "меню-часов", extra_windows=[menu_hour] if menu_hour else [])
 picker2._open_time_menu("minute")
 pump(app, 0.25)
 menu_min = getattr(picker2, "_time_menu", None)
-audit(app, "меню-минут", extra_windows=enu_min] if menu_min else [])
+audit(app, "меню-минут", extra_windows=[menu_min] if menu_min else [])
 picker2._apply()
 pump(app, 0.25)
 
@@ -410,7 +410,7 @@ def meeting(uid, title, start, room=""):
 
 
 app.update_calendar_events(
-    eeting("plan-uid", "Планинг недели", now + 40 * 60,
+    [meeting("plan-uid", "Планинг недели", now + 40 * 60,
              room="https://dion.vc/event/planning-room")], "vk")
 app.notifier.check()
 pump(app, 0.45)
@@ -436,7 +436,7 @@ app.settings_window._vk_show_help()
 pump(app, 0.3)
 help_win = app.settings_window._vk_help
 if help_win is not None and help_win.winfo_exists():
-    audit(app, "окно-помощи-vk", extra_windows=elp_win])
+    audit(app, "окно-помощи-vk", extra_windows=[help_win])
 
 # --- состояние 13: вопрос выхода ----------------------------------------
 app.panel._exit_app()
