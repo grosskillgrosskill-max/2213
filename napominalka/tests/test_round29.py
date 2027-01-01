@@ -197,7 +197,7 @@ if tk is not None and HAVE_DISPLAY:
 
     class TestPickerNearCursor(_UiBase):
         """Окно «Периода» открывается прямо у курсора — и никуда
-не улетает, каким бы тесным ни был экран снизу."""
+        не улетает, каким бы тесным ни был экран снизу."""
 
         def _check_on_screen(self, picker):
             sw = picker.winfo_screenwidth()
@@ -356,7 +356,7 @@ if tk is not None and HAVE_DISPLAY:
 
     class TestPickerIsInsideApp(_UiBase):
         """Открытый календарь — «внутри» приложения: панель под ним
-не прячется от щелчков по датам и меню времени."""
+        не прячется от щелчков по датам и меню времени."""
 
         def test_picker_registered_and_released(self):
             anchor = self._anchor_at(700, 300)
