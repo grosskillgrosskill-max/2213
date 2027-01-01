@@ -221,7 +221,7 @@ class TestDetectMeetingChanges(unittest.TestCase):
 
 class TestMergeKeepsUserState(unittest.TestCase):
     """«Глаза», уведомление о начале и запись об изменении переживают
-пересоздание записи кэша при переносе встречи сервером."""
+    пересоздание записи кэша при переносе встречи сервером."""
 
     def setUp(self):
         self.now = time.time()
