@@ -290,7 +290,7 @@ class TestPanelRound9(unittest.TestCase):
         labels = self._label_texts()
         self.assertTrue(any("Задача один" in t for t in labels))
         self.assertFalse(any("Задача два" in t for t in labels))
-        self.assertFalse(any("Созвон по бюджету" in t for labels))
+        self.assertFalse(any("Созвон по бюджету" in t for t in labels))
         # и обратно в «Встречу» тем же свободным переходом
         panel._switch_completed_filter("meetings")
         app.root.update()
